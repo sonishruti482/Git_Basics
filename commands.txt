@@ -3,6 +3,13 @@ git add <fileName>      ->   to add single file in tracking
 git add .               ->   to add all files in tracking
 git commit -m "message" ->  to commit tracked files
 
+git push -u origin <branchName>     ->  to set upstream
+git push                            ->  To push changes
+
+//less important
+git remote -v       ->       to check added origin
+git log             ->      to check logs
+
 
 //Vim editor commands
 i       ->  To insert something/type

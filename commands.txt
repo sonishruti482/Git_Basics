@@ -2,3 +2,9 @@ git init                ->   to initialize git repo
 git add <fileName>      ->   to add single file in tracking
 git add .               ->   to add all files in tracking
 git commit -m "message" ->  to commit tracked files
+
+
+//Vim editor commands
+i       ->  To insert something/type
+esc     ->  To exit from insert condition
+:wq     ->  To write and save

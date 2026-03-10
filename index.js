@@ -1,1 +1,1 @@
-console.log("shruti pagal hia")
+console.log("shruti jojwi")
